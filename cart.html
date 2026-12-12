@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - BiteBox</title>
+    <link rel="stylesheet" href="css/Style.css">
+    
+</head>
+<body>
+    <!--Header Section-->
+    
+    <header>
+        <nav>
+            <img src="assets/images/images/logo.png" alt="BiteBox" width="150">
+            
+            <a href="index.html">Home</a> 
+            <a href="menu.html">Menu</a> 
+            <a href="contact.html">Contact</a> 
+            <a href="about.html">About Us</a>
+            <a href="cart.html"><img src="assets/icon/icons/cart-button.png" alt="cart" width="20" height="20"></a>
+        </nav>
+   </header>
+
+   <!--Hero Section-->
+   <section id="cart-hero">
+        
+            <h1>Your Shopping Cart</h1>
+            <div class="divider">
+                <hr>
+                <img src="assets/images/images/fork-and-spoon.png" alt=" cart">
+                <hr>
+            </div>
+            <p>
+                Review your shopping cart item befor processing the checkout.
+                <br>
+                Update quantities, remove items, and confirm your order with ease.
+            </p>
+   </section>
+
+   <!--Shopping Cart Section-->
+  
+   
+   <section id="cart-details">
+        <section id="shopping-cart">
+            <table>
+                 <!--Item , Price Quantity, total , action -->
+                <thead>
+                    <!--Used for full Table heading-->
+                    <tr>
+                        <th>Item</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Total</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                <!--Used for full data of table-->
+
+                <!--Item 1-->
+                        <tr>
+                            <td>
+                                <div class="cart-item">
+                                    <img src="assets/images/images/margherita-pizza.png" alt="margherita-pizza" width="80">
+                                    <div>
+                                            <h3>Margherita Pizza</h3>
+                                            <p>Classic delight with fresh Cheese & basil</p>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Rs 299</td>
+                            <td>
+                                <div class="quantity-box">
+                                    <button>-</button>
+                                    <button>2</button>
+                                    <button>+</button>
+                                </div>
+                            </td>
+                            <td>598</td>
+                            <td><a href=""><img src="assets/icon/icons/delete.png" alt="delete" width="25"></a></td>
+                        </tr>
+
+                        <!--Item 2-->
+                        <tr>
+                            <td>
+                                <div class="cart-item">
+                                    <img src="assets/images/images/cheese-burger.png" alt="cheese-burger" width="80">
+                                        <div>
+                                            <h3>Cheesy-Burger</h3>
+                                            <p>Cheesy burger with Crunchy patty</p>
+                                        </div>
+                                </div>
+                            </td>
+                            <td>Rs 179</td>
+                            <td>
+                                <div class="quantity-box">
+                                    <button>-</button>
+                                    <button>1</button>
+                                    <button>+</button>
+                                </div>
+                            </td>
+                            <td>179</td>
+                            <td><a href=""><img src="assets/icon/icons/delete.png" alt="delete" width="25"></a></td>
+                        </tr>
+
+                        <!--Item 3-->
+                        <tr>
+                            <td>
+                                <div class="cart-item">
+                                    <img src="assets/images/images/red-sauce-pasta.png" alt="red-sauce-pasta" width="80">
+                                        <div>
+                                            <h3>Red Sauce Pasta</h3>
+                                            <p>Creamy delicious made with fresh Vegetables</p>
+                                        </div>
+                                </div>
+                            </td>
+                            <td>Rs 200</td>
+                            <td>
+                                    <div class="quantity-box">
+                                        <button>-</button>
+                                        <button>1</button>
+                                        <button>+</button>
+                                    </div>
+                            </td>
+                            <td>200</td>
+                            <td><a href=""><img src="assets/icon/icons/delete.png" alt="delete" width="25"></a></td>
+                        </tr>
+                
+                    </tbody>
+                </table>
+        </section>
+
+        <aside id="order-summary">
+            <h2>Order Summary</h2>
+
+            <p><span>Subtotal(3 Items)</span> <span>Rs 977</span></p>
+            <p><span>Delivery Charges</span> <span>Rs 40</span></p>
+            <p><span>Packaging Charges</span> <span>Rs 10</span></p>
+
+            <hr>
+            <h3><span>Total Amount</span> <span>Rs 1,027</span></h3>
+
+            <button type="button">Proceed to CheckOut</button>
+            <p><img src="assets/icon/icons/shield.png" alt="shield" width="18" height="18">Secure Checkout
+            </p>
+        </aside>
+   </section>
+
+   <!--Cart Action Buttons-->
+        <section id="cart-actions">
+            <a href="menu.html">
+                <img src="assets/icon/icons/left-arrow.png" alt="left-arrow">
+                    Continue Shopping
+            </a>
+
+            <button type="button">
+                <img src="assets/icon/icons/delete.png" alt="delete" width="18" height="18">
+                Clear Cart
+            </button>
+        </section>
+
+   
+   <!--Footer -->
+    <footer>
+        <div class="footer-container">
+        <section>
+            <img src="assets/images/logo.png" alt="logo" width="180">
+            <p>Delicious food delivered to your doorstep.
+                Fresh, fast and tasty!
+            </p>
+
+            <div>
+                <a href=""><img src="assets/icon/icons/facebook.png" alt="facebook" width="35" height="35"></a>
+                <a href=""><img src="assets/icon/icons/instagram.png" alt="insta" width="35" height="35"></a>
+                <a href=""><img src="assets/icon/icons/twitter.png" alt="twitter" width="35" height="35"></a>
+                <a href=""><img src="assets/icon/icons/youtube.png" alt="youtube" width="35" height="35"></a>
+            </div>
+        </section>
+
+
+        <!--Quick Links-->
+        <section>
+            <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>  
+                    <li><a href="contact.html">Contact</a></li>  
+                    <li><a href="about.html">About Us</a></li> 
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+        </section>
+        
+
+        <!--Customer Services-->
+        <section>
+            <h3>Customer Services</h3>
+                <ul>
+                    <li>Tract Order</li>
+                    <li>FAQs</li>
+                    <li>Shipping Policy</li>
+                    <li>Return Policy</li>
+                    <li>Terms & Condition</li>
+                </ul>
+        </section>
+        
+
+
+        <!--Contact Info-->
+        <section>
+            <h3>Contact Info</h3>
+            <p>📞 : +91-9863776812</p>
+            <p>📧 : biteboxrest@gmail.com</p>
+            <p>📍  : 123 Food Street, Borivali West, Mumbai 412570</p>
+        </section>
+        
+
+        <!--Payment Methods-->
+        <section>
+            <h3>Payment Method</h3>
+                <div>
+                    <img src="assets/images/visa.png" alt="visa" width="35" height="35">
+                    <img src="assets/images/upi.png" alt="upi" height="35" width="35">
+                    <img src="assets/images/mastercard.png" alt="card" height="35" width="35">
+                    <img src="assets/images/paytm.png" alt="pay" width="35" height="35">
+                </div>
+        </section>
+        </div>
+
+        <p>&copy; 2026 BiteBox. All Rights Reserved</p>
+    </footer>
+</body>
+</html>
